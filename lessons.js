@@ -2,6 +2,7 @@
 
 window.bananaLessons = (() => {
   const {words,key} = window.bananaCurriculum;
+  const arrows = window.ooArrows;
   const make = (tag, text, cls) => {
     const node = document.createElement(tag);
     if (text) node.textContent = text;
@@ -375,12 +376,13 @@ window.bananaLessons = (() => {
       step.textContent="Поле "+(field+1)+" / "+config.fields.length;
       grid.classList.remove("party");
       grid.replaceChildren(...items.map(word=>{
+        let cue;
         const tile=english(button("",()=>run(async()=>{
           tile.classList.remove("bounce");
           void tile.offsetWidth;
           tile.classList.add("bounce");
           tile.addEventListener("animationend",()=>tile.classList.remove("bounce"),{once:true});
-          if(await play(word)&&alive()){
+          if(await arrows.play(play,word,cue,{whole:true})&&alive()){
             if(!listened.has(word)){
               listened.add(word);
               tile.classList.add("done");
@@ -403,7 +405,9 @@ window.bananaLessons = (() => {
         const coin=make("img","","emcoin");
         coin.src="assets/meridian-emcoin.png";
         coin.alt="";
-        tile.append(make("span",word,"read-word"),mark,coin);
+        const label=make("span","","read-word");
+        cue=arrows.word(label,word);
+        tile.append(label,mark,coin);
         return tile;
       }));
       const advanceButton=button(field===config.fields.length-1?"Завершить":"Следующее поле",()=>{
@@ -425,8 +429,9 @@ window.bananaLessons = (() => {
     const grid=make("div","","pyramid");
     const nav=make("div","","compare");
     body.replaceChildren(tabs,grid,nav);
-    const highlight=button("Выделить Magic E",()=>{
+    const highlight=button("Подсказки Magic E и OO",()=>{
       marks=!marks;
+      context.stopVoice();
       draw();
     });
     const check=button("Read & Check",()=>{expression=false;context.stopVoice();draw();});
@@ -441,14 +446,19 @@ window.bananaLessons = (() => {
         const row=english(make("div","","pyramid-row"));
         for(const token of words(line)){
           const word=key(token);
-          const mark=marks&&(/[ou][b-df-hj-np-tv-z]e$/.test(word)||word.includes("oo"));
+          const mark=marks&&/[ou][b-df-hj-np-tv-z]e$/.test(word);
           const cls="reading-word"+(mark?" magic-mark":"");
-          if(expression)row.append(make("span",token,cls));
+          if(expression){
+            const label=make("span","",cls);
+            arrows.word(label,token,marks);
+            row.append(label);
+          }
           else {
-            const tile=button(token,()=>run(async()=>{
-              await play(word,()=>tile.classList.add("lit"));
+            const tile=button("",()=>run(async()=>{
+              await arrows.play(play,word,marks?cue:null,{whole:true,onPlaying:()=>tile.classList.add("lit")});
               tile.classList.remove("lit");
             }),cls);
+            const cue=arrows.word(tile,token,marks);
             row.append(tile);
           }
         }
@@ -462,7 +472,7 @@ window.bananaLessons = (() => {
           for(const [position,token] of tokens.entries()){
             if(!alive() || !row.isConnected) break;
             const node=nodes[position];
-            await play(key(token),()=>node.classList.add("lit"));
+            await arrows.play(play,key(token),marks?node.querySelector(".oo-badge"):null,{whole:true,onPlaying:()=>node.classList.add("lit")});
             node.classList.remove("lit");
           }
         }),"row-listen"));

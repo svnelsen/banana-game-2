@@ -208,7 +208,8 @@
                                "sha256":  "893FE961B2FE101E8575EE56465ED733C37DA35554F4ECCA8FA3678599A986F5",
                                "durationSeconds":  0.705,
                                "text":  "moon",
-                               "review":  "approved"
+                               "review":  "approved",
+                               "ooPhoneme":  "/uː/"
                            },
                   "zoo":  {
                               "category":  "words",
@@ -216,7 +217,8 @@
                               "sha256":  "FF3214552C6EE16D983B5024457B0C412363F25CBB3032F0186A8645C943D268",
                               "durationSeconds":  0.71,
                               "text":  "zoo",
-                              "review":  "approved"
+                              "review":  "approved",
+                              "ooPhoneme":  "/uː/"
                           },
                   "food":  {
                                "category":  "words",
@@ -224,7 +226,8 @@
                                "sha256":  "852280484D87BBF6396F10162739F6382C189DF79BFDDEB17783B5AA0172CD85",
                                "durationSeconds":  0.5,
                                "text":  "food",
-                               "review":  "approved"
+                               "review":  "approved",
+                               "ooPhoneme":  "/uː/"
                            },
                   "pool":  {
                                "category":  "words",
@@ -232,7 +235,8 @@
                                "sha256":  "F5A013AEF1DF2CC0F1F3C0EBD76B816C3B1196EF7D8C777E699F9F73E1F2A5ED",
                                "durationSeconds":  0.59,
                                "text":  "pool",
-                               "review":  "approved"
+                               "review":  "approved",
+                               "ooPhoneme":  "/uː/"
                            },
                   "cool":  {
                                "category":  "words",
@@ -240,7 +244,8 @@
                                "sha256":  "AFF6D83D24005B59D685CA2B348BF989EFAAD8E671C9887E4D617C7162D3575E",
                                "durationSeconds":  0.585,
                                "text":  "cool",
-                               "review":  "approved"
+                               "review":  "approved",
+                               "ooPhoneme":  "/uː/"
                            },
                   "room":  {
                                "category":  "words",
@@ -248,7 +253,8 @@
                                "sha256":  "50F41DF042474BF73C160A6B95CD2F6E99657CF15B3841F60467140AD7460888",
                                "durationSeconds":  0.69,
                                "text":  "room",
-                               "review":  "approved"
+                               "review":  "approved",
+                               "ooPhoneme":  "/uː/"
                            },
                   "spoon":  {
                                 "category":  "words",
@@ -256,7 +262,8 @@
                                 "sha256":  "BD339EC43440BBB17B0E7759C2BCF3E9685AD1AF5390A38307AC466690268306",
                                 "durationSeconds":  0.785,
                                 "text":  "spoon",
-                                "review":  "approved"
+                                "review":  "approved",
+                                "ooPhoneme":  "/uː/"
                             },
                   "boot":  {
                                "category":  "words",
@@ -264,7 +271,8 @@
                                "sha256":  "F6259273592FCA484A93375D202E66C2DEB7A2AD8E97F721793118C4208DF1E1",
                                "durationSeconds":  0.44,
                                "text":  "boot",
-                               "review":  "approved"
+                               "review":  "approved",
+                               "ooPhoneme":  "/uː/"
                            },
                   "roof":  {
                                "category":  "words",
@@ -272,7 +280,8 @@
                                "sha256":  "4CCAD441D04C14F929F789E39E84D83ED57BFA9C6E07364DA44388E9B069C8C5",
                                "durationSeconds":  0.50596,
                                "text":  "roof",
-                               "review":  "approved"
+                               "review":  "approved",
+                               "ooPhoneme":  "/uː/"
                            },
                   "soon":  {
                                "category":  "words",
@@ -280,7 +289,8 @@
                                "sha256":  "7BC845F63893849AA5D6AA6A771ACD4CD38DD9B8EB24E1F4A2F2C61A1C278CB5",
                                "durationSeconds":  0.685,
                                "text":  "soon",
-                               "review":  "approved"
+                               "review":  "approved",
+                               "ooPhoneme":  "/uː/"
                            },
                   "tooth":  {
                                 "category":  "words",
@@ -288,7 +298,8 @@
                                 "sha256":  "CE46941A7F4FF915267C2B79D5D72C3C1AA4298EB60F67695B05BE8175806F7D",
                                 "durationSeconds":  0.45,
                                 "text":  "tooth",
-                                "review":  "approved"
+                                "review":  "approved",
+                                "ooPhoneme":  "/uː/"
                             },
                   "shoot":  {
                                 "category":  "words",
@@ -296,7 +307,8 @@
                                 "sha256":  "3B96536698FB55F23F9440B6937DDBC155E91546F1AEB34ACE98C566E7D46E4D",
                                 "durationSeconds":  0.5,
                                 "text":  "shoot",
-                                "review":  "approved"
+                                "review":  "approved",
+                                "ooPhoneme":  "/uː/"
                             },
                   "book":  {
                                "category":  "words",
@@ -304,7 +316,8 @@
                                "sha256":  "5109FE81B7AE724F40B4E330AE8750A814E019E7A325CDF3309E6903B8D1A773",
                                "durationSeconds":  0.8,
                                "text":  "book",
-                               "review":  "approved"
+                               "review":  "approved",
+                               "ooPhoneme":  "/ʊ/"
                            },
                   "look":  {
                                "category":  "words",
@@ -312,7 +325,8 @@
                                "sha256":  "927C8D54DC4CC733D499FD89455480A3938FBE1C5ECD14801E07B380F721A3A2",
                                "durationSeconds":  0.93,
                                "text":  "look",
-                               "review":  "approved"
+                               "review":  "approved",
+                               "ooPhoneme":  "/ʊ/"
                            },
                   "cook":  {
                                "category":  "words",
@@ -320,7 +334,8 @@
                                "sha256":  "6990C36AC99BF4BFCFE6A9F5F185D1EF2C791BF63094D1BDC09CF4527C6BDAFC",
                                "durationSeconds":  0.72,
                                "text":  "cook",
-                               "review":  "approved"
+                               "review":  "approved",
+                               "ooPhoneme":  "/ʊ/"
                            },
                   "foot":  {
                                "category":  "words",
@@ -328,7 +343,8 @@
                                "sha256":  "55737B72293EEC458E5EC4E8B4AA7ADAE001E8220DFFD0A20EEFDA047CB1F220",
                                "durationSeconds":  0.84,
                                "text":  "foot",
-                               "review":  "approved"
+                               "review":  "approved",
+                               "ooPhoneme":  "/ʊ/"
                            },
                   "wood":  {
                                "category":  "words",
@@ -336,7 +352,8 @@
                                "sha256":  "70CA0C2043AE4CC8EBA3C5BCE0649312EA919FCCAD543BF4689B27C46C3DE40F",
                                "durationSeconds":  0.59,
                                "text":  "wood",
-                               "review":  "approved"
+                               "review":  "approved",
+                               "ooPhoneme":  "/ʊ/"
                            },
                   "good":  {
                                "category":  "words",
@@ -344,7 +361,8 @@
                                "sha256":  "87202F0E7CC8D23539CB1B671BB38E2676D657506208F86E4E63DE6C60B0E471",
                                "durationSeconds":  0.57,
                                "text":  "good",
-                               "review":  "approved"
+                               "review":  "approved",
+                               "ooPhoneme":  "/ʊ/"
                            },
                   "hood":  {
                                "category":  "words",
@@ -352,7 +370,8 @@
                                "sha256":  "8A4EFE556555F59717D110AC6D0403A1E35C941FC61756C280703B06080D03EB",
                                "durationSeconds":  0.49,
                                "text":  "hood",
-                               "review":  "approved"
+                               "review":  "approved",
+                               "ooPhoneme":  "/ʊ/"
                            },
                   "took":  {
                                "category":  "words",
@@ -360,7 +379,8 @@
                                "sha256":  "4544EA89BEAA7CD1551296C0DE32B074FB86EB4D659464774D9A89971FBB2577",
                                "durationSeconds":  0.34,
                                "text":  "took",
-                               "review":  "approved"
+                               "review":  "approved",
+                               "ooPhoneme":  "/ʊ/"
                            },
                   "hop":  {
                               "category":  "words",

@@ -62,9 +62,10 @@ window.bananaWorksheet = (() => {
         wrapper.querySelectorAll(".sort-word").forEach(node=>{
           node.classList.toggle("selected",node.dataset.word===w);
         });
-        await play(w);
+        await window.ooArrows.play(play,w,draft.checked?cue:null,{whole:true});
       }),"answer-chip sort-word"+(sortPick===w?" selected":"")+(draft.checked&&chosen===sortWords[w]?" checked":"")));
       tile.dataset.word=w;
+      const cue=window.ooArrows.word(tile,w,draft.checked);
       return tile;
     }
 
@@ -153,7 +154,9 @@ window.bananaWorksheet = (() => {
         const face=window.bananaTwins.figure("oo-"+id);
         const interior=make("div","","house-interior");
         for(const w of Object.keys(sortWords))if(draft.sorted[w]===id)interior.append(sortChip(w));
-        house.append(face,place,speaker(title,"oo-"+id),interior);
+        const audio=speaker(title,"oo-"+id);
+        audio.onclick=()=>run(()=>window.ooArrows.play(play,"oo-"+id,face.querySelector(".oo-badge")));
+        house.append(face,place,audio,interior);
         house.addEventListener("click",event=>{if(!event.target.closest("button"))assignHouse(id);});
         houses.append(house);
       }

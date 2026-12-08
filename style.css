@@ -31,6 +31,31 @@
 .golden-hunt #palm{filter:sepia(.88) saturate(1.75) drop-shadow(0 0 18px #ffcf65)}
 .golden-hunt .scene{border-color:#ffdf65}
 @media(prefers-reduced-motion:reduce){.oo-letter,.speaking .oo-figure{animation:none}}
+.oo-badge{--oo-accent:#075479;--oo-fill:#9cddf5c4;--oo-outline:#408daf;--oo-span:1.9em;position:relative;display:inline-block;white-space:nowrap;vertical-align:baseline;padding-top:.45em;margin-top:-.14em}
+.oo-badge[data-oo-sound="oo-short"]{--oo-accent:#753303;--oo-fill:#ffd0a4d9;--oo-outline:#b86d29;--oo-span:.84em}
+.oo-highlight{display:inline-block;border-radius:.24em}
+.oo-arrow{position:absolute;pointer-events:none;left:50%;top:.18em;width:var(--oo-span);height:0;border-top:.06em solid var(--oo-accent);transform:translateX(-50%) scaleX(1);visibility:hidden}
+.oo-arrow::before,.oo-arrow::after{content:"";position:absolute;top:-.145em;width:.22em;height:.22em;border:solid var(--oo-accent);border-width:.06em .06em 0 0}
+.oo-arrow::before{left:0;transform:rotate(-135deg)}
+.oo-arrow::after{right:0;transform:rotate(45deg)}
+.oo-badge:is(.oo-visible,.oo-playing)>.oo-arrow{visibility:visible}
+.oo-badge:is(.oo-visible,.oo-playing)>.oo-highlight{color:var(--oo-accent);background:var(--oo-fill);outline:1px solid var(--oo-outline)}
+.oo-phoneme-playing>.oo-highlight{animation:oo-sound-pulse var(--oo-duration,.5s) ease-in-out both}
+.oo-phoneme-playing>.oo-arrow{animation:oo-arrow-spread var(--oo-duration,.5s) ease-in-out both}
+.oo-phoneme-playing[data-oo-sound="oo-short"]>.oo-arrow{animation-name:oo-arrow-spring}
+.oo-word-playing>.oo-highlight{animation:oo-sound-pulse .26s ease-out both}
+.oo-word-playing>.oo-arrow{animation:oo-arrow-spring .26s ease-out both}
+.oo-figure .oo-badge{padding-top:.27em;line-height:1}
+.oo-figure .oo-arrow{top:.12em}
+.oo-figure .oo-highlight{padding:0 .06em .04em}
+.twins-intro .oo-badge[data-oo-sound="oo-short"]{--oo-span:1em}
+.sound-cameo .oo-figure{font-size:44px}
+.guided-row .oo-badge{font-size:.92em}
+.sort-house .oo-badge{font-size:.8em}
+@keyframes oo-sound-pulse{0%,100%{transform:scale(1);box-shadow:none}45%{transform:scale(1.055);box-shadow:0 0 .28em var(--oo-outline)}}
+@keyframes oo-arrow-spread{0%{transform:translateX(-50%) scaleX(.55)}70%,100%{transform:translateX(-50%) scaleX(1)}}
+@keyframes oo-arrow-spring{0%,100%{transform:translateX(-50%) scaleX(1)}38%{transform:translateX(-50%) scaleX(1.14)}68%{transform:translateX(-50%) scaleX(.95)}}
+@media(prefers-reduced-motion:reduce){.oo-playing>.oo-arrow,.oo-playing>.oo-highlight{animation:none!important}}
 *,*::before,*::after{box-sizing:border-box}
 [hidden]{display:none!important}
 body{margin:0;min-height:100svh;background:#07534d;color:var(--ink);font:700 1rem/1.36 system-ui,sans-serif}

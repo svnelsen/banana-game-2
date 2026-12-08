@@ -2,11 +2,13 @@
 
 window.bananaTwins = (() => {
   const {twins,magicU:magicUExamples,key} = window.bananaCurriculum;
+  const arrows=window.ooArrows;
 
   function figure(sound) {
     const root=document.createElement("span");
     root.className="oo-figure "+(sound==="oo-long"?"oo-long":"oo-short");
     root.setAttribute("aria-hidden","true");
+    const pair=document.createDocumentFragment();
     for(let i=0;i<2;i++){
       const letter=document.createElement("span");
       letter.className="oo-letter";
@@ -14,8 +16,9 @@ window.bananaTwins = (() => {
       const eyes=document.createElement("i");
       eyes.className="oo-eyes";
       letter.append(eyes);
-      root.append(letter);
+      pair.append(letter);
     }
+    root.append(arrows.badge(sound,pair));
     return root;
   }
 
@@ -81,9 +84,11 @@ window.bananaTwins = (() => {
     const {make,button,english}=ui;
     const list=make("div","","oo-examples");
     for(const word of group){
-      const card=english(button("",()=>api.run(()=>api.play(key(word))),"letter-tile example-word"));
+      let cue;
+      const card=english(button("",()=>api.run(()=>arrows.play(api.play,key(word),cue,{whole:true})),"letter-tile example-word"));
       const match=highlight.exec(word);
-      if(match){
+      if(window.ooPhonemes[key(word)]) cue=arrows.word(card,word,true);
+      else if(match){
         card.append(word.slice(0,match.index),make("strong",match[0]),word.slice(match.index+match[0].length));
         if(highlight.source==="u" && word.endsWith("e")){
           card.lastChild.textContent=card.lastChild.textContent.slice(0,-1);
@@ -115,7 +120,7 @@ window.bananaTwins = (() => {
     for(const [index,unit] of units.entries()){
       if(!api.alive())return;
       const clip=unit==="oo"?sound:unit==="c"?"k":unit;
-      await api.play(clip,()=>tiles[index].classList.add("lit"));
+      await arrows.play(api.play,clip,tiles[index].querySelector(".oo-badge"),{onPlaying:()=>tiles[index].classList.add("lit")});
       tiles[index].classList.remove("lit");
     }
   }
@@ -127,8 +132,7 @@ window.bananaTwins = (() => {
     const figures=make("div","","oo-groups twins-intro");
     for(const entry of twins){
       const tile=button("",()=>api.run(async()=>{
-        await api.play(entry.sound,()=>tile.classList.add("speaking"));
-        tile.classList.remove("speaking");
+        await arrows.play(api.play,entry.sound,tile.querySelector(".oo-badge"));
       }),"oo-group oo-character");
       tile.append(figure(entry.sound),make("strong",entry.name));
       figures.append(tile);
@@ -145,7 +149,11 @@ window.bananaTwins = (() => {
         const row=make("div","","letter-row guided-row");
         const image=make("canvas","","guided-art");
         image.width=120;image.height=120;image.hidden=true;
-        const tiles=units.map(unit=>english(make("span",unit,"letter-tile"+(unit==="oo"?" digraph "+sound:""))));
+        const tiles=units.map(unit=>{
+          const tile=english(make("span",unit,"letter-tile"+(unit==="oo"?" digraph "+sound:"")));
+          if(unit==="oo")tile.replaceChildren(arrows.badge(sound,"oo"));
+          return tile;
+        });
         row.append(...tiles);
         const next=button(step===guided.length-1?"Читать самому":"Дальше",()=>{
           if(++step===guided.length) independent();
@@ -155,7 +163,7 @@ window.bananaTwins = (() => {
         const listen=button("Слушать",()=>api.run(async()=>{
           await blend(api,units,tiles,sound);
           if(!api.alive())return;
-          await api.play(word,()=>row.classList.add("whole-lit"));
+          await arrows.play(api.play,word,row.querySelector(".oo-badge"),{whole:true,onPlaying:()=>row.classList.add("whole-lit")});
           row.classList.remove("whole-lit");
           if(!api.alive())return;
           picture(image.getContext("2d"),word,10,10,100);

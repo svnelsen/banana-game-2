@@ -2,6 +2,7 @@
 
 (() => {
   const {rounds,key} = window.bananaCurriculum;
+  const arrows = window.ooArrows;
   let roundId = 2;
   let decks = rounds[roundId].fields;
   let lesson = null;
@@ -187,7 +188,7 @@
       tile.className = "word";
       tile.lang = "en";
       tile.dataset.word = word;
-      tile.textContent = word;
+      arrows.word(tile,word);
       tile.style.setProperty("--tile", colors[i][0]);
       tile.style.setProperty("--edge", colors[i][1]);
       return tile;
@@ -205,11 +206,11 @@
     }));
   }
 
-  async function prompt(state, moveFocus = false) {
+  async function prompt(state, moveFocus = false, cue = null) {
     if (round !== state) return;
     setPhase("prompt");
     $("status").textContent = "Слушай слово…";
-    const played = await speak(state.sound || state.target);
+    const played = await arrows.play(speak,state.sound || state.target,cue);
     if (round !== state) return;
     $("status").textContent = played ? (state.rescue ? "Ещё несколько шагов до бананов!" : state.sound ? "Найди слово с этим звуком." : "Какое слово ты услышал?") : "Звук не запустился. Нажми «Слушать».";
     setPhase("ready");
@@ -249,13 +250,16 @@
     if (round !== state) return;
     if (sound) {
       const cameo = $("sound-cameo");
-      if(sound.startsWith("oo-")) cameo.replaceChildren(window.bananaTwins.figure(sound));
+      const ooDemo=sound==="oo-long" || sound==="oo-short";
+      if(ooDemo) cameo.replaceChildren(window.bananaTwins.figure(sound));
       else cameo.textContent = sound[0].toUpperCase() + (sound.endsWith("short") ? " ᶻᶻ" : " ✦");
       cameo.classList.toggle("awake", sound.endsWith("long"));
       cameo.hidden = false;
-      await delay(610);
+      if(ooDemo) await prompt(state,false,cameo.querySelector(".oo-badge"));
+      else await delay(610);
       if (round !== state) return;
       cameo.hidden = true;
+      if(ooDemo) return;
     }
     void prompt(state);
   }
@@ -263,7 +267,7 @@
   function clearHint() {
     for (const tile of $("board").querySelectorAll(".hint, .guided-away")) {
       tile.classList.remove("hint", "guided-away");
-      tile.textContent = tile.dataset.word;
+      arrows.word(tile,tile.dataset.word);
     }
   }
 
@@ -272,14 +276,16 @@
     const tile = [...$("board").children].find(item => item.dataset.word === state.target);
     if (!tile) return;
     tile.classList.add("hint");
-    tile.replaceChildren();
-    [...state.target].forEach((letter, i) => {
-      if (/[aiou]/i.test(letter) || (letter === "e" && i === state.target.length - 1)) {
-        const underline = document.createElement("u");
-        underline.textContent = letter;
-        tile.append(underline);
-      } else tile.append(document.createTextNode(letter));
-    });
+    if(!window.ooPhonemes[key(state.target)]){
+      tile.replaceChildren();
+      [...state.target].forEach((letter, i) => {
+        if (/[aiou]/i.test(letter) || (letter === "e" && i === state.target.length - 1)) {
+          const underline = document.createElement("u");
+          underline.textContent = letter;
+          tile.append(underline);
+        } else tile.append(document.createTextNode(letter));
+      });
+    }
     if (state.rescue && state.rescueMistakes >= 2) {
       for (const other of $("board").children) {
         if (other !== tile) {
@@ -393,7 +399,8 @@
     tile.classList.add("pressed");
     setPhase("answer");
     $("status").textContent = "Послушай выбранное слово…";
-    await speak(word);
+    const cue=[6,7,8].includes(roundId)?tile.querySelector(".oo-badge"):null;
+    await arrows.play(speak,word,cue,{whole:true});
     if (round !== state) return;
     tile.classList.remove("pressed");
     if (correct) {
