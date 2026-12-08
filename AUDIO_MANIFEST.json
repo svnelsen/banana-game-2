@@ -5,18 +5,20 @@
                   "hope":  {
                                "category":  "words",
                                "path":  "audio/words/hope.mp3",
-                               "sha256":  "507122611AFB49FDEC878F239D8DF65B7CFF4740EA6DB59CCC7301C9ACF03E29",
-                               "durationSeconds":  0.615,
+                               "sha256":  "8772727744C3E83CC8D1F0FDF0E44907A7DA02F2DDBA3359B5A22F783CBB276E",
+                               "durationSeconds":  1.015,
                                "text":  "hope",
-                               "review":  "approved"
+                               "review":  "approved",
+                               "sourceSha256":  "961E53034E43BF2C179AA997C982111E25249AB35EDB2470051596829ABAC10A"
                            },
                   "note":  {
                                "category":  "words",
                                "path":  "audio/words/note.mp3",
-                               "sha256":  "58C62F6CD05A0CF9D45E3244A8EBDEFC813E70DCDE8A5F733F69E32B54CB8003",
-                               "durationSeconds":  0.56,
+                               "sha256":  "D22F58D179E725116A9189B133D75EA26DEA6AAFFB1381B39F2FD969DA65F992",
+                               "durationSeconds":  0.955,
                                "text":  "note",
-                               "review":  "approved"
+                               "review":  "approved",
+                               "sourceSha256":  "D314C8957E72D0F7115CEAB9F4AE8F78A4E94CB10EA5FA33579D36BCA321A219"
                            },
                   "robe":  {
                                "category":  "words",
@@ -77,10 +79,11 @@
                   "rope":  {
                                "category":  "words",
                                "path":  "audio/words/rope.mp3",
-                               "sha256":  "0661D808CC0B0A6B4E9C4D989A76B690D7513238359920F2756ED30093D5DFF6",
-                               "durationSeconds":  0.525,
+                               "sha256":  "0C2CCAAE876F46DBA7D387CFFC609509488C177FF8661ED49BD011EF2E04D974",
+                               "durationSeconds":  0.985,
                                "text":  "rope",
-                               "review":  "approved"
+                               "review":  "approved",
+                               "sourceSha256":  "73B17F79D16584385F19DDC56D909FFF42257E506FE8EC39AEA1F0B417B7BBC0"
                            },
                   "cone":  {
                                "category":  "words",
@@ -109,10 +112,11 @@
                   "joke":  {
                                "category":  "words",
                                "path":  "audio/words/joke.mp3",
-                               "sha256":  "C4F52DC50B35A8B2BDCB11D7B51BDDB41407F139D4AE107131DD4A73F3781B08",
-                               "durationSeconds":  0.47,
+                               "sha256":  "58CFAB3FEF0C873639495C39A4B0C1198437DD7B3D392E4A845F4E2CC8EEA0FD",
+                               "durationSeconds":  0.91,
                                "text":  "joke",
-                               "review":  "approved"
+                               "review":  "approved",
+                               "sourceSha256":  "C8A9E189CA629B0329C13AEF23AB53ECECB8797F7C7FDFFE571CEC27CCBFC36D"
                            },
                   "globe":  {
                                 "category":  "words",
@@ -133,10 +137,11 @@
                   "cute":  {
                                "category":  "words",
                                "path":  "audio/words/cute.mp3",
-                               "sha256":  "2EBF641199F1815A673155BDBAD8B3995B774BD300B9D4B711FCEAF90A0A15B7",
-                               "durationSeconds":  0.405,
+                               "sha256":  "01F03B3AD127108D83A1A1E8BE887BBEC5491E0B681991D6CAE3A2E735FE4113",
+                               "durationSeconds":  0.855,
                                "text":  "cute",
-                               "review":  "approved"
+                               "review":  "approved",
+                               "sourceSha256":  "093938A1988638DE3A1D18465EF45E1BA873F2F3B964707E783CF69EF95DC884"
                            },
                   "tube":  {
                                "category":  "words",
@@ -181,10 +186,11 @@
                   "flute":  {
                                 "category":  "words",
                                 "path":  "audio/words/flute.mp3",
-                                "sha256":  "E52A3224805816CD6307F35B82C9754BABA5D5F3A7BBF1BB2F437F3697A0EA6E",
-                                "durationSeconds":  0.435,
+                                "sha256":  "B4415B9113202F0ACF58DB8CFA83EEC03FC11FCC64C244FE637A8538FBB9296B",
+                                "durationSeconds":  0.875,
                                 "text":  "flute",
-                                "review":  "approved"
+                                "review":  "approved",
+                                "sourceSha256":  "BF86B67F6CE9F8D298472CF848C5795A6E61A8A4425DB682689845C80547A65F"
                             },
                   "rude":  {
                                "category":  "words",
@@ -268,11 +274,12 @@
                   "boot":  {
                                "category":  "words",
                                "path":  "audio/words/boot.mp3",
-                               "sha256":  "F6259273592FCA484A93375D202E66C2DEB7A2AD8E97F721793118C4208DF1E1",
-                               "durationSeconds":  0.44,
+                               "sha256":  "380E29B6DF6E48ABE6BAF13C5A0D2892F25E0DFBBF5139BFE236D158667AFD9C",
+                               "durationSeconds":  0.88,
                                "text":  "boot",
                                "review":  "approved",
-                               "ooPhoneme":  "/uː/"
+                               "ooPhoneme":  "/uː/",
+                               "sourceSha256":  "075EE0E469845C2E3211F8F950066EB9B232C31F720A77AEF9B3ACCECDD06EEC"
                            },
                   "roof":  {
                                "category":  "words",
@@ -304,20 +311,22 @@
                   "shoot":  {
                                 "category":  "words",
                                 "path":  "audio/words/shoot.mp3",
-                                "sha256":  "3B96536698FB55F23F9440B6937DDBC155E91546F1AEB34ACE98C566E7D46E4D",
-                                "durationSeconds":  0.5,
+                                "sha256":  "28336D624A65AB88E27CBBB2CCB62F08096D9E97869CA82F6A712A8CC83D0C0A",
+                                "durationSeconds":  0.93,
                                 "text":  "shoot",
                                 "review":  "approved",
-                                "ooPhoneme":  "/uː/"
+                                "ooPhoneme":  "/uː/",
+                                "sourceSha256":  "CF5C680DBD8CC7781423E44CF163321AC838BD27DD5A706A416FB26454EB2654"
                             },
                   "book":  {
                                "category":  "words",
                                "path":  "audio/words/book.mp3",
-                               "sha256":  "5109FE81B7AE724F40B4E330AE8750A814E019E7A325CDF3309E6903B8D1A773",
-                               "durationSeconds":  0.8,
+                               "sha256":  "DD3C7B630EC9D768E12C8A5AD856D86518A50F069DF9C066EA1C789310F23F21",
+                               "durationSeconds":  0.925,
                                "text":  "book",
                                "review":  "approved",
-                               "ooPhoneme":  "/ʊ/"
+                               "ooPhoneme":  "/ʊ/",
+                               "sourceSha256":  "3E9AA0CD422B77E1A504B888A195CB9A41282F847BE3E0CAE2ABD3D933AB095F"
                            },
                   "look":  {
                                "category":  "words",
@@ -376,11 +385,12 @@
                   "took":  {
                                "category":  "words",
                                "path":  "audio/words/took.mp3",
-                               "sha256":  "4544EA89BEAA7CD1551296C0DE32B074FB86EB4D659464774D9A89971FBB2577",
-                               "durationSeconds":  0.34,
+                               "sha256":  "EFDCD909933200362D69EDDC732E727889001AF54D0493D79CEBF3D5F48280D5",
+                               "durationSeconds":  0.85,
                                "text":  "took",
                                "review":  "approved",
-                               "ooPhoneme":  "/ʊ/"
+                               "ooPhoneme":  "/ʊ/",
+                               "sourceSha256":  "E86FB0EBF871AB775E43ABACEA4950698CDDEA304CA9BA68C973ED3F3857AB21"
                            },
                   "hop":  {
                               "category":  "words",
