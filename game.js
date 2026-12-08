@@ -15,6 +15,10 @@
   const victory = window.MonkeyVictory.create();
   const audio = $("voice");
   const effectsAudio = $("effect-audio");
+  audio.addEventListener("playing",()=>effectsAudio.pause());
+  effectsAudio.addEventListener("playing",()=>{
+    if(!audio.paused && !audio.ended) effectsAudio.pause();
+  });
   const storageKey = "meridian-banana-game-2";
   const motion = matchMedia("(prefers-reduced-motion: reduce)");
   const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
