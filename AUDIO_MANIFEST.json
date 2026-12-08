@@ -1,0 +1,1151 @@
+{
+    "schemaVersion":  1,
+    "project":  "Banana Game 2",
+    "audio":  {
+                  "hope":  {
+                               "category":  "words",
+                               "path":  "audio/words/hope.mp3",
+                               "sha256":  "507122611AFB49FDEC878F239D8DF65B7CFF4740EA6DB59CCC7301C9ACF03E29",
+                               "durationSeconds":  0.615,
+                               "text":  "hope",
+                               "review":  "approved"
+                           },
+                  "note":  {
+                               "category":  "words",
+                               "path":  "audio/words/note.mp3",
+                               "sha256":  "58C62F6CD05A0CF9D45E3244A8EBDEFC813E70DCDE8A5F733F69E32B54CB8003",
+                               "durationSeconds":  0.56,
+                               "text":  "note",
+                               "review":  "approved"
+                           },
+                  "robe":  {
+                               "category":  "words",
+                               "path":  "audio/words/robe.mp3",
+                               "sha256":  "3D65DA74CDA8487648F1CB1F755A861D0CFC680337291F880626C6C47F131637",
+                               "durationSeconds":  0.615,
+                               "text":  "robe",
+                               "review":  "approved"
+                           },
+                  "code":  {
+                               "category":  "words",
+                               "path":  "audio/words/code.mp3",
+                               "sha256":  "4E9A123D0567E8311996D24F3C4EDB30334BEAAC78F82A3770EC74C82E18FFB2",
+                               "durationSeconds":  0.49,
+                               "text":  "code",
+                               "review":  "approved"
+                           },
+                  "rode":  {
+                               "category":  "words",
+                               "path":  "audio/words/rode.mp3",
+                               "sha256":  "071F79E0DF527C62E4CC3DC2F083CB5E22B04417430740D86E379EB617BCAFFD",
+                               "durationSeconds":  0.69,
+                               "text":  "rode",
+                               "review":  "approved"
+                           },
+                  "home":  {
+                               "category":  "words",
+                               "path":  "audio/words/home.mp3",
+                               "sha256":  "64B478475DBA727716F89FA6FA6ABD655E69B025CEF1D83C957F2071FAB3BC14",
+                               "durationSeconds":  0.565,
+                               "text":  "home",
+                               "review":  "approved"
+                           },
+                  "nose":  {
+                               "category":  "words",
+                               "path":  "audio/words/nose.mp3",
+                               "sha256":  "218CB443605DC35034C291C8A1DEDE91AA6BF35CDFB6472F783420D26334CB76",
+                               "durationSeconds":  0.83,
+                               "text":  "nose",
+                               "review":  "approved"
+                           },
+                  "rose":  {
+                               "category":  "words",
+                               "path":  "audio/words/rose.mp3",
+                               "sha256":  "99BA14CA1F59F339BF9159EDB694F65B6A7823A59B84132E7BB27D4059AD2AF6",
+                               "durationSeconds":  0.805,
+                               "text":  "rose",
+                               "review":  "approved"
+                           },
+                  "bone":  {
+                               "category":  "words",
+                               "path":  "audio/words/bone.mp3",
+                               "sha256":  "D7C56806DF7C92627EA94F4087D67218FD09A63D7F025107B4A5DC551C6F80FF",
+                               "durationSeconds":  0.64,
+                               "text":  "bone",
+                               "review":  "approved"
+                           },
+                  "rope":  {
+                               "category":  "words",
+                               "path":  "audio/words/rope.mp3",
+                               "sha256":  "0661D808CC0B0A6B4E9C4D989A76B690D7513238359920F2756ED30093D5DFF6",
+                               "durationSeconds":  0.525,
+                               "text":  "rope",
+                               "review":  "approved"
+                           },
+                  "cone":  {
+                               "category":  "words",
+                               "path":  "audio/words/cone.mp3",
+                               "sha256":  "EBB7834F6F689498A919AA36CD98596C698115305A48A4CB962D648FF2508677",
+                               "durationSeconds":  0.585,
+                               "text":  "cone",
+                               "review":  "approved"
+                           },
+                  "stone":  {
+                                "category":  "words",
+                                "path":  "audio/words/stone.mp3",
+                                "sha256":  "03D66C28D5E05CEE2D3A17260F63C3CCACCD0E1567E96DA6B674FDBE23ECFF9C",
+                                "durationSeconds":  0.775,
+                                "text":  "stone",
+                                "review":  "approved"
+                            },
+                  "hole":  {
+                               "category":  "words",
+                               "path":  "audio/words/hole.mp3",
+                               "sha256":  "F6D07D2CF7461CFEBF94A4D9FB6BA819D47ACFE2E70DA04E1A1AEDCF2603A478",
+                               "durationSeconds":  0.555,
+                               "text":  "hole",
+                               "review":  "approved"
+                           },
+                  "joke":  {
+                               "category":  "words",
+                               "path":  "audio/words/joke.mp3",
+                               "sha256":  "C4F52DC50B35A8B2BDCB11D7B51BDDB41407F139D4AE107131DD4A73F3781B08",
+                               "durationSeconds":  0.47,
+                               "text":  "joke",
+                               "review":  "approved"
+                           },
+                  "globe":  {
+                                "category":  "words",
+                                "path":  "audio/words/globe.mp3",
+                                "sha256":  "4D259B49788C296A70F4F4ECCD601D29672C949935CAE00CA72D45FD036E778A",
+                                "durationSeconds":  0.575,
+                                "text":  "globe",
+                                "review":  "approved"
+                            },
+                  "cube":  {
+                               "category":  "words",
+                               "path":  "audio/words/cube.mp3",
+                               "sha256":  "300855BD7B9E7D96D68DCE69BEB2FF194113F1D4C5BFB1D9ACDD1FC94ECE9D63",
+                               "durationSeconds":  0.465,
+                               "text":  "cube",
+                               "review":  "approved"
+                           },
+                  "cute":  {
+                               "category":  "words",
+                               "path":  "audio/words/cute.mp3",
+                               "sha256":  "2EBF641199F1815A673155BDBAD8B3995B774BD300B9D4B711FCEAF90A0A15B7",
+                               "durationSeconds":  0.405,
+                               "text":  "cute",
+                               "review":  "approved"
+                           },
+                  "tube":  {
+                               "category":  "words",
+                               "path":  "audio/words/tube.mp3",
+                               "sha256":  "1F16874A2A51B9EEBF60FBEC9928E0EC8CADAE348CBA02A71D8B3A16C74BB50A",
+                               "durationSeconds":  0.525,
+                               "text":  "tube",
+                               "review":  "approved"
+                           },
+                  "mule":  {
+                               "category":  "words",
+                               "path":  "audio/words/mule.mp3",
+                               "sha256":  "D27D312BB4D55C9FFBD0CCA307552D0A0ABEB8DCDAE6C72D7953678F7FFF44A9",
+                               "durationSeconds":  0.72,
+                               "text":  "mule",
+                               "review":  "approved"
+                           },
+                  "tune":  {
+                               "category":  "words",
+                               "path":  "audio/words/tune.mp3",
+                               "sha256":  "0893CB74B02ED7C2B289E1DA99B9CF2388C9DAE3FBD41503846BDBF5FA427D6F",
+                               "durationSeconds":  0.6,
+                               "text":  "tune",
+                               "review":  "approved"
+                           },
+                  "fuse":  {
+                               "category":  "words",
+                               "path":  "audio/words/fuse.mp3",
+                               "sha256":  "C746AC7B68380179EBD36FA1ABE1EA5789AED88C8DA7FF44BDE0E94917D93C2D",
+                               "durationSeconds":  0.66,
+                               "text":  "fuse",
+                               "review":  "approved"
+                           },
+                  "rule":  {
+                               "category":  "words",
+                               "path":  "audio/words/rule.mp3",
+                               "sha256":  "FF08684F5028D67D5CEC9F36B333FD1AFD2FA5229C8781C40695221EBDADE1E9",
+                               "durationSeconds":  0.68,
+                               "text":  "rule",
+                               "review":  "approved"
+                           },
+                  "flute":  {
+                                "category":  "words",
+                                "path":  "audio/words/flute.mp3",
+                                "sha256":  "E52A3224805816CD6307F35B82C9754BABA5D5F3A7BBF1BB2F437F3697A0EA6E",
+                                "durationSeconds":  0.435,
+                                "text":  "flute",
+                                "review":  "approved"
+                            },
+                  "rude":  {
+                               "category":  "words",
+                               "path":  "audio/words/rude.mp3",
+                               "sha256":  "AEFBBD7885AFBF3E03179E1C942EB43C1EC69E0F4817C7735C1FD72CA3A3444F",
+                               "durationSeconds":  0.64,
+                               "text":  "rude",
+                               "review":  "approved"
+                           },
+                  "june":  {
+                               "category":  "words",
+                               "path":  "audio/words/june.mp3",
+                               "sha256":  "F13DD1EB24A510567A186FC87C608529CE8A9EC5F1A221891C2AD0F42D56116D",
+                               "durationSeconds":  0.655,
+                               "text":  "June",
+                               "review":  "approved"
+                           },
+                  "moon":  {
+                               "category":  "words",
+                               "path":  "audio/words/moon.mp3",
+                               "sha256":  "893FE961B2FE101E8575EE56465ED733C37DA35554F4ECCA8FA3678599A986F5",
+                               "durationSeconds":  0.705,
+                               "text":  "moon",
+                               "review":  "approved"
+                           },
+                  "zoo":  {
+                              "category":  "words",
+                              "path":  "audio/words/zoo.mp3",
+                              "sha256":  "FF3214552C6EE16D983B5024457B0C412363F25CBB3032F0186A8645C943D268",
+                              "durationSeconds":  0.71,
+                              "text":  "zoo",
+                              "review":  "approved"
+                          },
+                  "food":  {
+                               "category":  "words",
+                               "path":  "audio/words/food.mp3",
+                               "sha256":  "852280484D87BBF6396F10162739F6382C189DF79BFDDEB17783B5AA0172CD85",
+                               "durationSeconds":  0.5,
+                               "text":  "food",
+                               "review":  "approved"
+                           },
+                  "pool":  {
+                               "category":  "words",
+                               "path":  "audio/words/pool.mp3",
+                               "sha256":  "F5A013AEF1DF2CC0F1F3C0EBD76B816C3B1196EF7D8C777E699F9F73E1F2A5ED",
+                               "durationSeconds":  0.59,
+                               "text":  "pool",
+                               "review":  "approved"
+                           },
+                  "cool":  {
+                               "category":  "words",
+                               "path":  "audio/words/cool.mp3",
+                               "sha256":  "AFF6D83D24005B59D685CA2B348BF989EFAAD8E671C9887E4D617C7162D3575E",
+                               "durationSeconds":  0.585,
+                               "text":  "cool",
+                               "review":  "approved"
+                           },
+                  "room":  {
+                               "category":  "words",
+                               "path":  "audio/words/room.mp3",
+                               "sha256":  "50F41DF042474BF73C160A6B95CD2F6E99657CF15B3841F60467140AD7460888",
+                               "durationSeconds":  0.69,
+                               "text":  "room",
+                               "review":  "approved"
+                           },
+                  "spoon":  {
+                                "category":  "words",
+                                "path":  "audio/words/spoon.mp3",
+                                "sha256":  "BD339EC43440BBB17B0E7759C2BCF3E9685AD1AF5390A38307AC466690268306",
+                                "durationSeconds":  0.785,
+                                "text":  "spoon",
+                                "review":  "approved"
+                            },
+                  "boot":  {
+                               "category":  "words",
+                               "path":  "audio/words/boot.mp3",
+                               "sha256":  "F6259273592FCA484A93375D202E66C2DEB7A2AD8E97F721793118C4208DF1E1",
+                               "durationSeconds":  0.44,
+                               "text":  "boot",
+                               "review":  "approved"
+                           },
+                  "roof":  {
+                               "category":  "words",
+                               "path":  "audio/words/roof.mp3",
+                               "sha256":  "4CCAD441D04C14F929F789E39E84D83ED57BFA9C6E07364DA44388E9B069C8C5",
+                               "durationSeconds":  0.50596,
+                               "text":  "roof",
+                               "review":  "approved"
+                           },
+                  "soon":  {
+                               "category":  "words",
+                               "path":  "audio/words/soon.mp3",
+                               "sha256":  "7BC845F63893849AA5D6AA6A771ACD4CD38DD9B8EB24E1F4A2F2C61A1C278CB5",
+                               "durationSeconds":  0.685,
+                               "text":  "soon",
+                               "review":  "approved"
+                           },
+                  "tooth":  {
+                                "category":  "words",
+                                "path":  "audio/words/tooth.mp3",
+                                "sha256":  "CE46941A7F4FF915267C2B79D5D72C3C1AA4298EB60F67695B05BE8175806F7D",
+                                "durationSeconds":  0.45,
+                                "text":  "tooth",
+                                "review":  "approved"
+                            },
+                  "shoot":  {
+                                "category":  "words",
+                                "path":  "audio/words/shoot.mp3",
+                                "sha256":  "3B96536698FB55F23F9440B6937DDBC155E91546F1AEB34ACE98C566E7D46E4D",
+                                "durationSeconds":  0.5,
+                                "text":  "shoot",
+                                "review":  "approved"
+                            },
+                  "book":  {
+                               "category":  "words",
+                               "path":  "audio/words/book.mp3",
+                               "sha256":  "5109FE81B7AE724F40B4E330AE8750A814E019E7A325CDF3309E6903B8D1A773",
+                               "durationSeconds":  0.8,
+                               "text":  "book",
+                               "review":  "approved"
+                           },
+                  "look":  {
+                               "category":  "words",
+                               "path":  "audio/words/look.mp3",
+                               "sha256":  "927C8D54DC4CC733D499FD89455480A3938FBE1C5ECD14801E07B380F721A3A2",
+                               "durationSeconds":  0.93,
+                               "text":  "look",
+                               "review":  "approved"
+                           },
+                  "cook":  {
+                               "category":  "words",
+                               "path":  "audio/words/cook.mp3",
+                               "sha256":  "6990C36AC99BF4BFCFE6A9F5F185D1EF2C791BF63094D1BDC09CF4527C6BDAFC",
+                               "durationSeconds":  0.72,
+                               "text":  "cook",
+                               "review":  "approved"
+                           },
+                  "foot":  {
+                               "category":  "words",
+                               "path":  "audio/words/foot.mp3",
+                               "sha256":  "55737B72293EEC458E5EC4E8B4AA7ADAE001E8220DFFD0A20EEFDA047CB1F220",
+                               "durationSeconds":  0.84,
+                               "text":  "foot",
+                               "review":  "approved"
+                           },
+                  "wood":  {
+                               "category":  "words",
+                               "path":  "audio/words/wood.mp3",
+                               "sha256":  "70CA0C2043AE4CC8EBA3C5BCE0649312EA919FCCAD543BF4689B27C46C3DE40F",
+                               "durationSeconds":  0.59,
+                               "text":  "wood",
+                               "review":  "approved"
+                           },
+                  "good":  {
+                               "category":  "words",
+                               "path":  "audio/words/good.mp3",
+                               "sha256":  "87202F0E7CC8D23539CB1B671BB38E2676D657506208F86E4E63DE6C60B0E471",
+                               "durationSeconds":  0.57,
+                               "text":  "good",
+                               "review":  "approved"
+                           },
+                  "hood":  {
+                               "category":  "words",
+                               "path":  "audio/words/hood.mp3",
+                               "sha256":  "8A4EFE556555F59717D110AC6D0403A1E35C941FC61756C280703B06080D03EB",
+                               "durationSeconds":  0.49,
+                               "text":  "hood",
+                               "review":  "approved"
+                           },
+                  "took":  {
+                               "category":  "words",
+                               "path":  "audio/words/took.mp3",
+                               "sha256":  "4544EA89BEAA7CD1551296C0DE32B074FB86EB4D659464774D9A89971FBB2577",
+                               "durationSeconds":  0.34,
+                               "text":  "took",
+                               "review":  "approved"
+                           },
+                  "hop":  {
+                              "category":  "words",
+                              "path":  "audio/words/hop.mp3",
+                              "sha256":  "1E2C1F8FCEE7CBE5BEE3CA1DE21D6F588E2E63E24273057E79FAF8CAE90EE452",
+                              "durationSeconds":  0.32,
+                              "text":  "hop",
+                              "review":  "approved"
+                          },
+                  "not":  {
+                              "category":  "words",
+                              "path":  "audio/words/not.mp3",
+                              "sha256":  "156A76E34D5FE431D80497B4150EA6DD968424D4511F7DDB2F9143FEC1701D43",
+                              "durationSeconds":  0.542,
+                              "text":  "not",
+                              "review":  "approved"
+                          },
+                  "rob":  {
+                              "category":  "words",
+                              "path":  "audio/words/rob.mp3",
+                              "sha256":  "13ADDFF9ECCCF1DE2C68332DEEF486D0A397FCD047B284857F8FDC9B86CFEC1C",
+                              "durationSeconds":  0.62596,
+                              "text":  "rob",
+                              "review":  "approved"
+                          },
+                  "rod":  {
+                              "category":  "words",
+                              "path":  "audio/words/rod.mp3",
+                              "sha256":  "065588069A471CC80A96A06E0987D89E785F98D97A09739EF2B3ED6DEF834517",
+                              "durationSeconds":  0.65,
+                              "text":  "rod",
+                              "review":  "approved"
+                          },
+                  "hot":  {
+                              "category":  "words",
+                              "path":  "audio/words/hot.mp3",
+                              "sha256":  "1492A5405990ABFB7D3C346F46DE8CFBD6DAB34CCFC2DE4851E7B41099856693",
+                              "durationSeconds":  0.402,
+                              "text":  "hot",
+                              "review":  "approved"
+                          },
+                  "pot":  {
+                              "category":  "words",
+                              "path":  "audio/words/pot.mp3",
+                              "sha256":  "4D3EA9A0E19202C59A4911553CF523333E333F8780D72BECB568B257AAED7152",
+                              "durationSeconds":  0.735,
+                              "text":  "pot",
+                              "review":  "approved"
+                          },
+                  "dog":  {
+                              "category":  "words",
+                              "path":  "audio/words/dog.mp3",
+                              "sha256":  "E98C5A7CB4EB6B6911AAC871558C3ABBFCE7ADF630946F9D253CBA9FE6147FB7",
+                              "durationSeconds":  0.555,
+                              "text":  "dog",
+                              "review":  "approved"
+                          },
+                  "cub":  {
+                              "category":  "words",
+                              "path":  "audio/words/cub.mp3",
+                              "sha256":  "3669AC1C9D01CCCFF51EAA8ADDB30B5A9AC0EDB243C8E57D337806861D1489E9",
+                              "durationSeconds":  0.38596,
+                              "text":  "cub",
+                              "review":  "approved"
+                          },
+                  "cut":  {
+                              "category":  "words",
+                              "path":  "audio/words/cut.mp3",
+                              "sha256":  "2108F04A16FEDE8BED44C4B48E86A5AF4F96D3FB520294A3720C7533E85E9B47",
+                              "durationSeconds":  0.39383,
+                              "text":  "cut",
+                              "review":  "approved"
+                          },
+                  "tub":  {
+                              "category":  "words",
+                              "path":  "audio/words/tub.mp3",
+                              "sha256":  "AB723534BA69C6A1E5F35E85ABAFEABCAC2371BEFF260D014EC0FB451B8C45CE",
+                              "durationSeconds":  0.37242,
+                              "text":  "tub",
+                              "review":  "approved"
+                          },
+                  "sun":  {
+                              "category":  "words",
+                              "path":  "audio/words/sun.mp3",
+                              "sha256":  "5041AD382E9AE0C70747848DAB08BC7DDADC65E6957AF4037980F484C08928EC",
+                              "durationSeconds":  0.43567,
+                              "text":  "sun",
+                              "review":  "approved"
+                          },
+                  "run":  {
+                              "category":  "words",
+                              "path":  "audio/words/run.mp3",
+                              "sha256":  "8381B695C689212C105BF6743A8D16258543BD6CA2B2A7CD65417DE4081D6A32",
+                              "durationSeconds":  0.37825,
+                              "text":  "run",
+                              "review":  "approved"
+                          },
+                  "fun":  {
+                              "category":  "words",
+                              "path":  "audio/words/fun.mp3",
+                              "sha256":  "427DA42AA33A69794AF9752A5D0E0FDF66BB74A0E2C472A6B7267292814E00EF",
+                              "durationSeconds":  0.41346,
+                              "text":  "fun",
+                              "review":  "approved"
+                          },
+                  "mud":  {
+                              "category":  "words",
+                              "path":  "audio/words/mud.mp3",
+                              "sha256":  "4510E4BD8C64D867DC1323BDA85188CF0E5B7E962A23835C386CA5E085DDE90A",
+                              "durationSeconds":  0.6,
+                              "text":  "mud",
+                              "review":  "approved"
+                          },
+                  "nut":  {
+                              "category":  "words",
+                              "path":  "audio/words/nut.mp3",
+                              "sha256":  "C710B4D9BA0AF4CD5399057401767B2D837BB98D49F5DA623410CDC911364064",
+                              "durationSeconds":  0.44933,
+                              "text":  "nut",
+                              "review":  "approved"
+                          },
+                  "he":  {
+                             "category":  "words",
+                             "path":  "audio/words/he.mp3",
+                             "sha256":  "C7269D2261A30629E8B2EE375C4748C0B212D48AE7912E82DA157620864928CD",
+                             "durationSeconds":  0.344,
+                             "text":  "he",
+                             "review":  "approved"
+                         },
+                  "has":  {
+                              "category":  "words",
+                              "path":  "audio/words/has.mp3",
+                              "sha256":  "3E06663DF052EEE6504295DEBA6E4E4F1BE773CAFA0601C48443588482052342",
+                              "durationSeconds":  0.70646,
+                              "text":  "has",
+                              "review":  "approved"
+                          },
+                  "a":  {
+                            "category":  "words",
+                            "path":  "audio/words/a.mp3",
+                            "sha256":  "0561FE3419CC909CC41B0A6D8161547DAA7895F1327DEBC92704EBC7C77C666C",
+                            "durationSeconds":  0.333,
+                            "text":  "a",
+                            "review":  "approved"
+                        },
+                  "red":  {
+                              "category":  "words",
+                              "path":  "audio/words/red.mp3",
+                              "sha256":  "D71329C5DAC84D2F43AEB82F83932AF7E0BA498F5E63B63C67D87806E43D8C94",
+                              "durationSeconds":  0.515,
+                              "text":  "red",
+                              "review":  "approved"
+                          },
+                  "she":  {
+                              "category":  "words",
+                              "path":  "audio/words/she.mp3",
+                              "sha256":  "163C9F377190705CED9B7060AF6A4EFFBCBE741E906CC0F96D479F8EC04D7356",
+                              "durationSeconds":  0.464,
+                              "text":  "she",
+                              "review":  "approved"
+                          },
+                  "big":  {
+                              "category":  "words",
+                              "path":  "audio/words/big.mp3",
+                              "sha256":  "DE241DD41F4DB1734B741389AF8065D864D6BBEBF17096AA0B3BC459B99A31F9",
+                              "durationSeconds":  0.629,
+                              "text":  "big",
+                              "review":  "approved"
+                          },
+                  "i":  {
+                            "category":  "words",
+                            "path":  "audio/words/i.mp3",
+                            "sha256":  "FB6CA0D3EC1B7A59EE3E1A08B6D3AC30CBCF64E864D4DA2567B35122FB89FCA1",
+                            "durationSeconds":  0.286,
+                            "text":  "I",
+                            "review":  "approved"
+                        },
+                  "can":  {
+                              "category":  "words",
+                              "path":  "audio/words/can.mp3",
+                              "sha256":  "B9A34AEB21CBB329199C1C4DC0B9BA673FD50576ABDB07FF574C09D188BE1FA5",
+                              "durationSeconds":  0.748,
+                              "text":  "can",
+                              "review":  "approved"
+                          },
+                  "at":  {
+                             "category":  "words",
+                             "path":  "audio/words/at.mp3",
+                             "sha256":  "77F82C0E7A3D09751BAFF8220C34B3F92340CF32BF6EB7A5FE0F00F063F77B87",
+                             "durationSeconds":  0.755,
+                             "text":  "at",
+                             "review":  "approved"
+                         },
+                  "the":  {
+                              "category":  "words",
+                              "path":  "audio/words/the.mp3",
+                              "sha256":  "48B2F13DBDB8837AADBAB43F8B96DC080D3439FDB12AD1C2D36D03CFFA927FD0",
+                              "durationSeconds":  0.4,
+                              "text":  "the",
+                              "review":  "approved"
+                          },
+                  "fish":  {
+                               "category":  "words",
+                               "path":  "audio/words/fish.mp3",
+                               "sha256":  "6A5D40C1A479FB439970F9366E429B91D22FB74741B08DA4D8CFDEC1FD92D0D5",
+                               "durationSeconds":  0.715,
+                               "text":  "fish",
+                               "review":  "approved"
+                           },
+                  "swim":  {
+                               "category":  "words",
+                               "path":  "audio/words/swim.mp3",
+                               "sha256":  "0BF380B0E43C72FC40A82AC11D66A079757F5DE75C3F002A5A71382C667278C0",
+                               "durationSeconds":  0.77158,
+                               "text":  "swim",
+                               "review":  "approved"
+                           },
+                  "in":  {
+                             "category":  "words",
+                             "path":  "audio/words/in.mp3",
+                             "sha256":  "86BD0474E5B9F98C02FF3EE901E2D7FC903A3BC7E4585BD5D4E804C49849124A",
+                             "durationSeconds":  0.60196,
+                             "text":  "in",
+                             "review":  "approved"
+                         },
+                  "pyramid-01":  {
+                                     "category":  "sentences",
+                                     "path":  "audio/sentences/pyramid-01.mp3",
+                                     "sha256":  "67E890202C0F1D05C4116577E5114A51D0A4A3D5C6E1DCDA0A811DD6B407BAB0",
+                                     "durationSeconds":  1.48,
+                                     "text":  "He has a red cube.",
+                                     "review":  "approved"
+                                 },
+                  "pyramid-02":  {
+                                     "category":  "sentences",
+                                     "path":  "audio/sentences/pyramid-02.mp3",
+                                     "sha256":  "B583473F30986C8CC05F4916B83467A33A9050717A9AF9242F0FE049AAAA8E0A",
+                                     "durationSeconds":  1.31,
+                                     "text":  "She has a big book.",
+                                     "review":  "approved"
+                                 },
+                  "pyramid-03":  {
+                                     "category":  "sentences",
+                                     "path":  "audio/sentences/pyramid-03.mp3",
+                                     "sha256":  "803C6FF825D3879FDBC2C807A31A17B88BAE126B39DE2BF2D12F9B4B92834B82",
+                                     "durationSeconds":  1.455,
+                                     "text":  "I can look at the moon.",
+                                     "review":  "approved"
+                                 },
+                  "pyramid-04":  {
+                                     "category":  "sentences",
+                                     "path":  "audio/sentences/pyramid-04.mp3",
+                                     "sha256":  "BE653732979708C8CD6FD68655A3B23FD6DAC1DEB1EAE4EBC63BE836928C5C7B",
+                                     "durationSeconds":  1.535,
+                                     "text":  "The dog has a bone.",
+                                     "review":  "approved"
+                                 },
+                  "pyramid-05":  {
+                                     "category":  "sentences",
+                                     "path":  "audio/sentences/pyramid-05.mp3",
+                                     "sha256":  "5917F15FF489BA414ACAAD76197739BD7ECA9EC960D383289CF84E9BF7CB56A0",
+                                     "durationSeconds":  1.3,
+                                     "text":  "He can cook fish.",
+                                     "review":  "approved"
+                                 },
+                  "pyramid-06":  {
+                                     "category":  "sentences",
+                                     "path":  "audio/sentences/pyramid-06.mp3",
+                                     "sha256":  "80FFD07FF7DE6B77749C73B7F862FA8C50348D0DFFB46825651D3A824A74B6CD",
+                                     "durationSeconds":  1.645,
+                                     "text":  "I can swim in the pool.",
+                                     "review":  "approved"
+                                 },
+                  "o-short":  {
+                                  "category":  "phonemes",
+                                  "path":  "audio/phonemes/o-short.mp3",
+                                  "sha256":  "2AD76F2CBBD922515BEF9BAF386ECE0787F5619203CFCF4B7DCA82EB3009E3FA",
+                                  "durationSeconds":  0.32,
+                                  "text":  "/ɒ/",
+                                  "review":  "approved"
+                              },
+                  "o-long":  {
+                                 "category":  "phonemes",
+                                 "path":  "audio/phonemes/o-long.mp3",
+                                 "sha256":  "1961B6EB1A457D446A924AA6B0A445DA205EBB47935926B63DEE42B305C1F2C1",
+                                 "durationSeconds":  0.539,
+                                 "text":  "/əʊ/",
+                                 "review":  "approved"
+                             },
+                  "u-short":  {
+                                  "category":  "phonemes",
+                                  "path":  "audio/phonemes/u-short.mp3",
+                                  "sha256":  "81F8FAA45DDBB3180AA8FDF9F847D32D07B4409F7970A8B83DE690C0F9BD3E41",
+                                  "durationSeconds":  0.325,
+                                  "text":  "/ʌ/",
+                                  "review":  "approved"
+                              },
+                  "u-long":  {
+                                 "category":  "phonemes",
+                                 "path":  "audio/phonemes/u-long.mp3",
+                                 "sha256":  "D3E45848D98B66AF32B298484DD58DC2B4BE1A36B99BDF6731F47C0D63F2A382",
+                                 "durationSeconds":  0.552,
+                                 "text":  "/juː/",
+                                 "review":  "approved"
+                             },
+                  "j":  {
+                            "category":  "phonemes",
+                            "path":  "audio/phonemes/j.mp3",
+                            "sha256":  "9748E5C0F7F78EA9075CDFC8E075552F7B1FADA8AA8962AA67BC6E9535D31F01",
+                            "durationSeconds":  0.232,
+                            "text":  "/dʒ/",
+                            "review":  "approved"
+                        },
+                  "y":  {
+                            "category":  "phonemes",
+                            "path":  "audio/phonemes/y.mp3",
+                            "sha256":  "E60DB1351E625310596AE66A228FA20AE3E2EF5E0AFED10605E7BC3FFA5F7BB2",
+                            "durationSeconds":  0.896,
+                            "text":  "/j/",
+                            "review":  "approved",
+                            "sourceSha256":  "EE7A6352B3673118DEC82F6D9B9F4D3E6CDDF564D332C7964B7B91E9CEF814C4"
+                        },
+                  "a-long":  {
+                                 "category":  "phonemes",
+                                 "path":  "audio/phonemes/a-long.mp3",
+                                 "sha256":  "257961103F1CBCE3D5ADEE5FB3E35D869FC84C872DF5009DF5480E03816A57C2",
+                                 "durationSeconds":  0.671,
+                                 "text":  "/eɪ/",
+                                 "review":  "approved"
+                             },
+                  "i-long":  {
+                                 "category":  "phonemes",
+                                 "path":  "audio/phonemes/i-long.mp3",
+                                 "sha256":  "8D305625FDF2FA0C10FD50E88F929A130F73DB04DE723C012C02C433522247EB",
+                                 "durationSeconds":  0.68499,
+                                 "text":  "/aɪ/",
+                                 "review":  "approved"
+                             },
+                  "a-short":  {
+                                  "category":  "phonemes",
+                                  "path":  "audio/phonemes/a-short.mp3",
+                                  "sha256":  "8CB548F6AC4E22E3D6A03D0E6EE0C81778FF5DD300DC85FFBA12AE5ABAD53E8F",
+                                  "durationSeconds":  0.60499,
+                                  "text":  "/æ/",
+                                  "review":  "approved"
+                              },
+                  "i-short":  {
+                                  "category":  "phonemes",
+                                  "path":  "audio/phonemes/i-short.mp3",
+                                  "sha256":  "ABC641C49BFF8DD256CAB992E78D28807EF9DC5282BBCACEC3E0ECD5EB3CB705",
+                                  "durationSeconds":  0.34499,
+                                  "text":  "/ɪ/",
+                                  "review":  "approved"
+                              },
+                  "b":  {
+                            "category":  "phonemes",
+                            "path":  "audio/phonemes/b.mp3",
+                            "sha256":  "4B0199EA40C1B2C9D8E4279C010B37BE1BCE2E3CCA4F931B881C5B5F64C38B6A",
+                            "durationSeconds":  0.30397,
+                            "text":  "/b/",
+                            "review":  "approved"
+                        },
+                  "d":  {
+                            "category":  "phonemes",
+                            "path":  "audio/phonemes/d.mp3",
+                            "sha256":  "E27B5ABBD79D94545EF197C6CC081357D78E28DE0248EBE8D18DFFED05938F2E",
+                            "durationSeconds":  0.25898,
+                            "text":  "/d/",
+                            "review":  "approved"
+                        },
+                  "f":  {
+                            "category":  "phonemes",
+                            "path":  "audio/phonemes/f.mp3",
+                            "sha256":  "C5D03946E4CB9ED923C4E0CB94E9C767FFF8D9361691965AA00970F65DD60BFC",
+                            "durationSeconds":  0.35497,
+                            "text":  "/f/",
+                            "review":  "approved"
+                        },
+                  "g":  {
+                            "category":  "phonemes",
+                            "path":  "audio/phonemes/g.mp3",
+                            "sha256":  "9B9515B5B0A24A8734AF713B28C4AA64E603E0AA5A9ED8FDD9E9AF928EBC6370",
+                            "durationSeconds":  0.352,
+                            "text":  "/ɡ/",
+                            "review":  "approved"
+                        },
+                  "h":  {
+                            "category":  "phonemes",
+                            "path":  "audio/phonemes/h.mp3",
+                            "sha256":  "52E900EBDF8AC86D26D41495A415852D523C3C322A8F6F41325D45C59A2007C3",
+                            "durationSeconds":  0.23898,
+                            "text":  "/h/",
+                            "review":  "approved"
+                        },
+                  "k":  {
+                            "category":  "phonemes",
+                            "path":  "audio/phonemes/k.mp3",
+                            "sha256":  "30A553BB8A470764505DA53A604EBC32331FFA1408715FE4213C63ECAB383EF1",
+                            "durationSeconds":  0.21497,
+                            "text":  "/k/",
+                            "review":  "approved"
+                        },
+                  "l":  {
+                            "category":  "phonemes",
+                            "path":  "audio/phonemes/l.mp3",
+                            "sha256":  "CC9F6EA184FE1D50696AD3BAECB356AC1824D7AA11E8402F6EBF83830F411B17",
+                            "durationSeconds":  0.73998,
+                            "text":  "/l/",
+                            "review":  "approved"
+                        },
+                  "m":  {
+                            "category":  "phonemes",
+                            "path":  "audio/phonemes/m.mp3",
+                            "sha256":  "ABA63EB8F2515582BCF44E0A8E7B7EDDD5ECCAEA79F164E75DA9F75EB025BC18",
+                            "durationSeconds":  0.76499,
+                            "text":  "/m/",
+                            "review":  "approved"
+                        },
+                  "n":  {
+                            "category":  "phonemes",
+                            "path":  "audio/phonemes/n.mp3",
+                            "sha256":  "7E2E862B8F2FD597FD3A3156760F2A771F8D7699C14A1662D7DD05F7628D1133",
+                            "durationSeconds":  0.71998,
+                            "text":  "/n/",
+                            "review":  "approved"
+                        },
+                  "p":  {
+                            "category":  "phonemes",
+                            "path":  "audio/phonemes/p.mp3",
+                            "sha256":  "81BE136E73C52E73F9AB5486020731018D5FEC1045A163D8F7F5DDF63E4A14A7",
+                            "durationSeconds":  0.26499,
+                            "text":  "/p/",
+                            "review":  "approved"
+                        },
+                  "r":  {
+                            "category":  "phonemes",
+                            "path":  "audio/phonemes/r.mp3",
+                            "sha256":  "DF1601224D932D909680DBC0DD31D263E0A8B772152847EC769001A3BF96A00F",
+                            "durationSeconds":  0.80798,
+                            "text":  "/r/",
+                            "review":  "approved"
+                        },
+                  "s":  {
+                            "category":  "phonemes",
+                            "path":  "audio/phonemes/s.mp3",
+                            "sha256":  "3CCBEA6B6B4BD966712BB47D545DA7EFF2B691029F06E5A24282D310760DB0CD",
+                            "durationSeconds":  0.62499,
+                            "text":  "/s/",
+                            "review":  "approved"
+                        },
+                  "t":  {
+                            "category":  "phonemes",
+                            "path":  "audio/phonemes/t.mp3",
+                            "sha256":  "663E1F394E113E7139FB45B395AD9FB2DC0C811E821CF064C7710C99A06F357C",
+                            "durationSeconds":  0.28499,
+                            "text":  "/t/",
+                            "review":  "approved"
+                        },
+                  "w":  {
+                            "category":  "phonemes",
+                            "path":  "audio/phonemes/w.mp3",
+                            "sha256":  "E4230B64480EDD50813A4BFCDACBB9A02AF88CBC3F1899748800CFA91DA0C10D",
+                            "durationSeconds":  0.896,
+                            "text":  "/w/",
+                            "review":  "approved"
+                        },
+                  "z":  {
+                            "category":  "phonemes",
+                            "path":  "audio/phonemes/z.mp3",
+                            "sha256":  "68E3265B60FADFFF18BC1764F122698765E06F37D9851B29D2592EF7E23EAA5B",
+                            "durationSeconds":  0.97701,
+                            "text":  "/z/",
+                            "review":  "approved"
+                        },
+                  "sh":  {
+                             "category":  "phonemes",
+                             "path":  "audio/phonemes/sh.mp3",
+                             "sha256":  "33507BAB82A391BBF7D5E4805ECA4A7C1400841C8AEFD35B16AA06459762D4BF",
+                             "durationSeconds":  0.95,
+                             "text":  "/ʃ/",
+                             "review":  "approved"
+                         },
+                  "th-voiceless":  {
+                                       "category":  "phonemes",
+                                       "path":  "audio/phonemes/th-voiceless.mp3",
+                                       "sha256":  "E5D09B816AE4C181F9FBE6E01FBD4547F35382050F685AAC7FEFE451A44BBE35",
+                                       "durationSeconds":  0.39,
+                                       "text":  "/θ/",
+                                       "review":  "approved"
+                                   },
+                  "th-voiced":  {
+                                    "category":  "phonemes",
+                                    "path":  "audio/phonemes/th-voiced.mp3",
+                                    "sha256":  "39A929F01EF5EA36D5631CF69FEE193D906AD6B2CC62BCD36FEEB73EC7E8F1F5",
+                                    "durationSeconds":  0.355,
+                                    "text":  "/ð/",
+                                    "review":  "approved"
+                                },
+                  "ch":  {
+                             "category":  "phonemes",
+                             "path":  "audio/phonemes/ch.mp3",
+                             "sha256":  "56713699A9C58EB9BC84EA7ED12413C9ED84EE72FBBFECDEC87C3FF2CAA43597",
+                             "durationSeconds":  1.3,
+                             "text":  "/tʃ/",
+                             "review":  "approved"
+                         },
+                  "oo-long":  {
+                                  "category":  "phonemes",
+                                  "path":  "audio/phonemes/oo-long.mp3",
+                                  "sha256":  "685D37BAECDF1BF909C5D2BCB6D04F390D0168EF38A083E5E8E93AEEC2A6E705",
+                                  "durationSeconds":  0.7,
+                                  "text":  "/uː/",
+                                  "review":  "approved"
+                              },
+                  "oo-short":  {
+                                   "category":  "phonemes",
+                                   "path":  "audio/phonemes/oo-short.mp3",
+                                   "sha256":  "5AAFB10E975224C66CB74FAAC24BF5F5CB87630695252A02AE235368D878F9E5",
+                                   "durationSeconds":  0.35,
+                                   "text":  "/ʊ/",
+                                   "review":  "approved"
+                               },
+                  "cap":  {
+                              "category":  "words",
+                              "path":  "audio/words/cap.mp3",
+                              "sha256":  "11fec22c825afde19f919e201bfbbc61a125d95e19f62672c7b5d2d094af2ffe",
+                              "durationSeconds":  0.572,
+                              "text":  "cap",
+                              "review":  "approved"
+                          },
+                  "cape":  {
+                               "category":  "words",
+                               "path":  "audio/words/cape.mp3",
+                               "sha256":  "3eb882fe2b930dd948eee420b4fe1d84c12ef2b838fbfc8535fe4aeb4473a97f",
+                               "durationSeconds":  0.591,
+                               "text":  "cape",
+                               "review":  "approved"
+                           },
+                  "kit":  {
+                              "category":  "words",
+                              "path":  "audio/words/kit.mp3",
+                              "sha256":  "0d18bb54f7ef32d7cc9b09328551601f7b983c786b5c50c4e282441a38e92719",
+                              "durationSeconds":  0.524,
+                              "text":  "kit",
+                              "review":  "approved"
+                          },
+                  "kite":  {
+                               "category":  "words",
+                               "path":  "audio/words/kite.mp3",
+                               "sha256":  "63be8812af8d3ed370f70cf08e9fdb61d69c0ae107364ca2867ba230a3d9e5bc",
+                               "durationSeconds":  1.872,
+                               "text":  "kite",
+                               "review":  "approved"
+                           },
+                  "shine":  {
+                                "category":  "words",
+                                "path":  "audio/words/shine.mp3",
+                                "sha256":  "6c0812fc148fb2fab87d7ec62059a8bce078ce75b38be4f4b0a463a453a2c530",
+                                "durationSeconds":  0.935,
+                                "text":  "shine",
+                                "review":  "approved"
+                            },
+                  "snake":  {
+                                "category":  "words",
+                                "path":  "audio/words/snake.mp3",
+                                "sha256":  "7b84473349299453ca0b02ecd5bd3f6dc7f1f53ffce8271ffcecf4f373caa56c",
+                                "durationSeconds":  0.812,
+                                "text":  "snake",
+                                "review":  "approved"
+                            },
+                  "pond":  {
+                               "category":  "words",
+                               "path":  "audio/words/pond.mp3",
+                               "sha256":  "6C5914B018C0822D3AB486974C37F9783623441264146156B2D92EA3F631886D",
+                               "durationSeconds":  0.98938,
+                               "text":  "pond",
+                               "review":  "approved"
+                           },
+                  "listen-and-find":  {
+                                          "category":  "phrases",
+                                          "path":  "audio/phrases/listen-and-find.mp3",
+                                          "sha256":  "f2679484cedfcdcc087d9cf8ac3d115e1117b583b8de8b721471d3a65307a6a4",
+                                          "durationSeconds":  1.702,
+                                          "text":  "Listen and find!",
+                                          "review":  "approved"
+                                      },
+                  "find-all-the-words-with-this-sound":  {
+                                                             "category":  "phrases",
+                                                             "path":  "audio/phrases/find-all-the-words-with-this-sound.mp3",
+                                                             "sha256":  "749fcff3c5b1ae42998e34c5714491d377e5c718f36aedd40b5d349070bd3a35",
+                                                             "durationSeconds":  2.955,
+                                                             "text":  "Find all the words with this sound!",
+                                                             "review":  "approved"
+                                                         },
+                  "listen-and-make-the-word":  {
+                                                   "category":  "phrases",
+                                                   "path":  "audio/phrases/listen-and-make-the-word.mp3",
+                                                   "sha256":  "0edfafad59f7ba2f61e54f2900197cce84f79b407a56962ea2ed6007b465e18b",
+                                                   "durationSeconds":  2.112,
+                                                   "text":  "Listen and make the word!",
+                                                   "review":  "approved"
+                                               },
+                  "read-first":  {
+                                     "category":  "phrases",
+                                     "path":  "audio/phrases/read-first.mp3",
+                                     "sha256":  "c7f214266de0d9fe5c8ab53bcd0075ee291669ea8bff84c3933292cb45ba7159",
+                                     "durationSeconds":  1.374,
+                                     "text":  "Read first.",
+                                     "review":  "approved"
+                                 },
+                  "then-listen":  {
+                                      "category":  "phrases",
+                                      "path":  "audio/phrases/then-listen.mp3",
+                                      "sha256":  "82a28bf55599fb1be748a512e21c8cee1ea14e03c7e8e91fe73964b4a25d3887",
+                                      "durationSeconds":  1.263,
+                                      "text":  "Then listen!",
+                                      "review":  "approved"
+                                  },
+                  "try-again":  {
+                                    "category":  "phrases",
+                                    "path":  "audio/phrases/try-again.mp3",
+                                    "sha256":  "206b44a56d772b277a5d9eabcd5c13808fd01aecc8b8b27ae507135bdf80e515",
+                                    "durationSeconds":  1.295,
+                                    "text":  "Try again!",
+                                    "review":  "approved"
+                                },
+                  "read-with-expression":  {
+                                               "category":  "phrases",
+                                               "path":  "audio/phrases/read-with-expression.mp3",
+                                               "sha256":  "b963958779d8d71f17884ca04bd0f75aa1f82d8a57f95a0a91e1b5c25e542101",
+                                               "durationSeconds":  0.679,
+                                               "text":  "Read with expression!",
+                                               "review":  "approved"
+                                           },
+                  "wake-up":  {
+                                  "category":  "phrases",
+                                  "path":  "audio/phrases/wake-up.mp3",
+                                  "sha256":  "deccce7a361e0f963bbb25a32bcacc059938d477609cf01324ac455810a22e10",
+                                  "durationSeconds":  0.917,
+                                  "text":  "Wake up!",
+                                  "review":  "approved"
+                              },
+                  "sleepy-vowel":  {
+                                       "category":  "phrases",
+                                       "path":  "audio/phrases/sleepy-vowel.mp3",
+                                       "sha256":  "1ebe7b10694e8a0f4e0659acc9653bff9fd43e5aa2f7752e6b6dba602e1020b1",
+                                       "durationSeconds":  1.44,
+                                       "text":  "Sleepy vowel!",
+                                       "review":  "approved"
+                                   },
+                  "say-your-name":  {
+                                        "category":  "phrases",
+                                        "path":  "audio/phrases/say-your-name.mp3",
+                                        "sha256":  "e1f33936e56789aa999093999f6a2454213b6d2991b2e1b996ecde877dcb9026",
+                                        "durationSeconds":  1.341,
+                                        "text":  "Say your name!",
+                                        "review":  "approved"
+                                    },
+                  "magic-e-is-silent":  {
+                                            "category":  "phrases",
+                                            "path":  "audio/phrases/magic-e-is-silent.mp3",
+                                            "sha256":  "9cda1242b9f9253e16783dc1f77ee5ac4a7b982b7d89161de797f3e5d834bbd2",
+                                            "durationSeconds":  2.045,
+                                            "text":  "Magic E is silent!",
+                                            "review":  "approved"
+                                        },
+                  "sweet-dreams":  {
+                                       "category":  "phrases",
+                                       "path":  "audio/phrases/sweet-dreams.mp3",
+                                       "sha256":  "445cc14abaf3e73a52b76e73824f05fe429c47fd8eb8dfcb4ade66e15b844024",
+                                       "durationSeconds":  1.444,
+                                       "text":  "Sweet dreams!",
+                                       "review":  "approved"
+                                   },
+                  "yes":  {
+                              "category":  "phrases",
+                              "path":  "audio/phrases/yes.mp3",
+                              "sha256":  "2f53a33b55423e84c1dcfa3b843cff6d66dad87638e785c048bac57cf2f6f77b",
+                              "durationSeconds":  0.953,
+                              "text":  "Yes!",
+                              "review":  "approved"
+                          },
+                  "no":  {
+                             "category":  "phrases",
+                             "path":  "audio/phrases/no.mp3",
+                             "sha256":  "2b6af6eee86ad1a5de17dd4ac31dfe3daa55f556a4e10fa5ba1d2415160e42c2",
+                             "durationSeconds":  0.767,
+                             "text":  "No!",
+                             "review":  "approved"
+                         },
+                  "wow":  {
+                              "category":  "phrases",
+                              "path":  "audio/phrases/wow.mp3",
+                              "sha256":  "b0ff7fa7f06bde87cf26cfa75f6b506204fb186d5abc032fa852fb16ed7664b0",
+                              "durationSeconds":  0.723,
+                              "text":  "Wow!",
+                              "review":  "approved"
+                          },
+                  "fantastic-take-1":  {
+                                           "category":  "phrases",
+                                           "path":  "audio/phrases/fantastic-take-1.mp3",
+                                           "sha256":  "6aeeef3bc502e0637a14f7482d3bae4fcc8c33f717b0074a69aa51837deb1c5a",
+                                           "durationSeconds":  1.087,
+                                           "text":  "Fantastic!",
+                                           "review":  "approved"
+                                       },
+                  "fantastic-take-2":  {
+                                           "category":  "phrases",
+                                           "path":  "audio/phrases/fantastic-take-2.mp3",
+                                           "sha256":  "d0d1f81d53177d38d7d18a5b3f50a401b34e5586ea91f8b48559b2ccd6d1e156",
+                                           "durationSeconds":  1.12996,
+                                           "text":  "Fantastic!",
+                                           "review":  "approved"
+                                       },
+                  "well-done":  {
+                                    "category":  "phrases",
+                                    "path":  "audio/phrases/well-done.mp3",
+                                    "sha256":  "1c6f3b038b823cf96e49ae7df4f414a55b83e3814c926c753f29cc9ccdf36dde",
+                                    "durationSeconds":  0.917,
+                                    "text":  "Well done!",
+                                    "review":  "approved"
+                                },
+                  "lets-go-bananas":  {
+                                          "category":  "phrases",
+                                          "path":  "audio/phrases/lets-go-bananas.mp3",
+                                          "sha256":  "f423e87c95e95415bfc1f3ac88ce2066e484e63ded578ca353eaeac930389525",
+                                          "durationSeconds":  1.341,
+                                          "text":  "Let\u0027s go bananas!",
+                                          "review":  "approved"
+                                      },
+                  "effectWin":  {
+                                    "category":  "effects",
+                                    "path":  "audio/effects/win.mp3",
+                                    "sha256":  "428097a1bbd03d45ed00bd34b162947eaa827ff2c455631f74f87fa3475593b9",
+                                    "durationSeconds":  0.59,
+                                    "text":  "",
+                                    "review":  "approved"
+                                },
+                  "effect-ping":  {
+                                      "category":  "effects",
+                                      "path":  "audio/effects/ping.mp3",
+                                      "sha256":  "a639af0cd0673ea72affb4f19e3f2a87ecb6164bf1785c8bf4011560ec46d4c5",
+                                      "durationSeconds":  0.18,
+                                      "text":  "",
+                                      "review":  "approved"
+                                  },
+                  "effect-swoosh":  {
+                                        "category":  "effects",
+                                        "path":  "audio/effects/swoosh.mp3",
+                                        "sha256":  "5efef1801e72a3d5314c6845a7ced0160f4f1a2e19539795d4df847809bce313",
+                                        "durationSeconds":  0.23,
+                                        "text":  "",
+                                        "review":  "approved"
+                                    },
+                  "effect-pop":  {
+                                     "category":  "effects",
+                                     "path":  "audio/effects/pop.mp3",
+                                     "sha256":  "cbdda7c0d74db2f552679a23a7e8f12c18aa6210da4b9dc16dec50517baf3302",
+                                     "durationSeconds":  0.14,
+                                     "text":  "",
+                                     "review":  "approved"
+                                 },
+                  "effect-climb-jump":  {
+                                            "sha256":  "30344D2B70A842CDF3A38DB9817684CC2725A177CBD1D9E7094C51F4E333D34F",
+                                            "text":  "climb-jump",
+                                            "durationSeconds":  0.24,
+                                            "path":  "audio/effects/climb-jump.wav",
+                                            "category":  "effects",
+                                            "review":  "inherited from released Banana Game"
+                                        },
+                  "effect-climb-slide":  {
+                                             "sha256":  "00CCC60DC1E5396CB4502E03F32FA9F5FE6A91E697AFFDC39C0B1A082E783891",
+                                             "text":  "climb-slide",
+                                             "durationSeconds":  0.23002,
+                                             "path":  "audio/effects/climb-slide.wav",
+                                             "category":  "effects",
+                                             "review":  "inherited from released Banana Game"
+                                         },
+                  "effect-climb-summit":  {
+                                              "sha256":  "0CC5EA13F94A8DBB8F9F19A14DAEE2C1F36BA9901FC43CA2A13B01AA7C8BFEB7",
+                                              "text":  "climb-summit",
+                                              "durationSeconds":  0.31497,
+                                              "path":  "audio/effects/climb-summit.wav",
+                                              "category":  "effects",
+                                              "review":  "inherited from released Banana Game"
+                                          }
+              }
+}
