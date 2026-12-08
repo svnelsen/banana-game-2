@@ -33,8 +33,8 @@
 @media(prefers-reduced-motion:reduce){.oo-letter,.speaking .oo-figure{animation:none}}
 .oo-badge{--oo-accent:#075479;--oo-fill:#9cddf5c4;--oo-outline:#408daf;--oo-span:1.9em;position:relative;display:inline-block;white-space:nowrap;vertical-align:baseline;padding-top:.45em;margin-top:-.14em}
 .oo-badge[data-oo-sound="oo-short"]{--oo-accent:#753303;--oo-fill:#ffd0a4d9;--oo-outline:#b86d29;--oo-span:.84em}
-.oo-highlight{display:inline-block;border-radius:.24em}
-.oo-arrow{position:absolute;pointer-events:none;left:50%;top:.18em;width:var(--oo-span);height:0;border-top:.06em solid var(--oo-accent);transform:translateX(-50%) scaleX(1);visibility:hidden}
+.oo-highlight{display:inline-block;border-radius:.24em;transition-property:none}
+.oo-arrow{position:absolute;pointer-events:none;left:50%;top:.18em;width:var(--oo-span);height:0;border-top:.06em solid var(--oo-accent);transform:translateX(-50%) scaleX(1);visibility:hidden;transition-property:none}
 .oo-arrow::before,.oo-arrow::after{content:"";position:absolute;top:-.145em;width:.22em;height:.22em;border:solid var(--oo-accent);border-width:.06em .06em 0 0}
 .oo-arrow::before{left:0;transform:rotate(-135deg)}
 .oo-arrow::after{right:0;transform:rotate(45deg)}
